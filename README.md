@@ -4,58 +4,44 @@
 
 -->
 
-### Hey there 👋 My name is Rami Reddy Kasu! 
-<!--
-**kasuramireddy1990/kasuramireddy1990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Rami Reddy Kasu 👋
 
-Here are some ideas to get you started:
+Lead Data Engineer & Data Quality Analyst | 11+ years in retail and banking | Bangalore, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+I design and lead the build of production-grade big data pipelines and data platforms, and I make sure the data they deliver can be trusted. My work spans large-scale migrations, dimensional and Data Vault modelling, and data quality frameworks for regulatory reporting.
 
--->
+What I do today
 
-With 11+ years of Exp working with huge Data to solve complex business problems, ability to write technical
-code and articulate in simple business terms with excellent communication skills. I am a full stack Data
-Engineer ability to perform Data Analysis, build production ready Bigdata Pipelines and apply ML algorithms.
+	•	Lead data engineering for the AI Pipelines team at ANZ
+	•	Migrating legacy Teradata/Oracle workloads to Trino/Starburst, including a 45 TB move to a private cloud
+	•	Building DBT data models (Star Schema, Data Vault) with automated data quality checks
+	•	Designing data quality frameworks for regulatory reports
 
-🌱 **I’m currently exploring:** Generative AI with Chat GPT
+Focus areas
 
-🔭 **I’m currently working on:** Data Migration 
+	•	Data platform and pipeline architecture (batch and orchestrated workflows)
+	•	Data migration and modernization
+	•	Data quality, validation and observability
+	•	Mentoring engineers and setting engineering standards
 
-💬 **Ask me about** Python, Machine Learning, Cosmos, jokes, Foosball, Swimming, Gym and a good playlist🎧
+Tech stack
 
-⚡ **Fun fact:** 7% of American adults believe that chocolate milk comes from brown cows.
+Area	Tools
+Languages	Python, PySpark, SQL, PL/SQL
+Processing	Spark, Hadoop, HDFS, Oozie, Sqoop
+Modelling and transformation	DBT, Star Schema, Data Vault
+Orchestration	Airflow
+Query and warehouse	Trino, Starburst, Teradata, Oracle, PostgreSQL
+Cloud and platform	AWS (S3), Red Hat OpenShift, Kubernetes
+BI	Power BI, Superset
+ML / AI	Pandas, TensorFlow, OpenCV, NLP basics, Generative AI
 
-💻 **Code carousel:** "saippuakivikauppias".That's the world's longest palindrome word which is used by Finnish people daily. And here you're not even able to pronounce it😂
+Currently exploring
 
-📄 **Resume** : [Click to view](https://drive.google.com/file/d/1sc5t3Pq0oOvsRyWdL2rM-GHAms0-X1VZ/view?usp=sharing)
+Generative AI and prompt engineering applied to data engineering workflows.
 
-**We can connect over:**
+Connect
 
-[![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/rami-reddy-kasu-b3baa6bb/)&nbsp;
-### Languages and Tools
+LinkedIn | Resume
 
-
-| Python | Spark | SQL | PLSQL | DBT | Visual Basic (VBA)|
-| :---: | :---: | :---: | :---: | :---: | :---: |
-
-
-| Hadoop Ecosystem | HDFS | Spark | Oozie | Sqoop |
-| :---: | :---: | :---: | :---: | :---: |
-
-| Pandas | SMTP lib | Tensorflow | OpenCV | Matplotlib |
-| :---: | :---: | :---: | :---: | :---: |
-
-| VScode | Starburst | GoogleColab | Jupyter Notebook | Github |
-| :---: | :---: | :---: | :---: | :---: |
-
-| Amazon S3 | Redhat OpenShift | Airflow | AWS Machine Learning | Data Analysis |
-| :---: | :---: | :---: | :---: | :---: |
-
+Outside work: Foosball, swimming, the gym and a good playlist 🎧
