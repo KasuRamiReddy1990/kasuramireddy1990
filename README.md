@@ -1,6 +1,8 @@
 # Hi, I'm Rami Reddy Kasu 👋
 
-<img align="right" alt="Illustration of a person working with data dashboards" src="https://github.com/KasuRamiReddy1990/kasuramireddy1990/raw/main/gif.gif" width="280"/>
+<table>
+<tr>
+<td valign="top">
 
 **Lead Data Engineer | AI Data Pipelines**<br>
 11+ years in Retail and Banking | Bangalore, India
@@ -11,7 +13,14 @@ I design and lead the delivery of production-grade data pipelines and platforms,
 
 AI is only as good as the data behind it. I want to bring that foundation to customer-facing teams and take AI solutions from messy, real-world problems to production.
 
-<br clear="right"/>
+</td>
+<td width="300" valign="top">
+
+<img alt="Illustration of a person working with data dashboards" src="https://github.com/KasuRamiReddy1990/kasuramireddy1990/raw/main/gif.gif" width="280"/>
+
+</td>
+</tr>
+</table>
 
 ## What I do today
 
